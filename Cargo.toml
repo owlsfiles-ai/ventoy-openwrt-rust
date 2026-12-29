@@ -1,0 +1,14 @@
+[package]
+name = "ventoy-openwrt"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Ventoy OpenWrt plugin helper: pack kernel modules, add new OpenWrt releases, fix squashfs images (Rust edition)"
+
+[[bin]]
+name = "ventoy-openwrt"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+strip = true
